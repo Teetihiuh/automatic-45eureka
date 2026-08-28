@@ -32,7 +32,7 @@ export async function onRequest(context) {
   const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(userAgent);
 
   if (isMobile) {
-    return Response.redirect("https://bowedarrangements.com/yx2rike9?key=3d38933d0e2887669a633b9a4c43e85c", 302);
+    return Response.redirect("https://rippledismantle.com/n0mcen0j?key=611df7dae461bbe72e163b92a6326638", 302);
   } else {
     return Response.redirect("https://www.google.com", 302);
   }
